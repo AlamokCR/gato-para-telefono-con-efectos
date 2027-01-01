@@ -1,0 +1,7 @@
+# Generados por build.py
+/index.html
+/gato-por-liebre.html
+
+.env*
+node_modules/
+__pycache__/
